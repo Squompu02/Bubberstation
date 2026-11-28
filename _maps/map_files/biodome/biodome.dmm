@@ -54152,7 +54152,11 @@
 /turf/open/floor/iron,
 /area/station/engineering/lobby)
 "sHh" = (
-/obj/machinery/computer/telecomms/traffic,
+/obj/structure/table,
+/obj/item/phone{
+	pixel_x = -3
+	},
+/obj/item/cigbutt,
 /turf/open/floor/iron/dark,
 /area/station/tcommsat/computer)
 "sHp" = (

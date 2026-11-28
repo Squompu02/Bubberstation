@@ -1,6 +1,6 @@
 /datum/action/cooldown/mob_cooldown/aphrodisiacal_bite
 	name = "Inject Aphrodisiac"
-	desc = "Sink your fangs into another and inject them with your aphrodisiac. Right click to switch venom."
+	desc = "Sink your fangs into another and inject them with your aphrodisiac."
 
 	button_icon = 'modular_zubbers/icons/mob/actions/quirks/aphrodisiacal_bite.dmi'
 	button_icon_state = "aphrodisiac"
@@ -26,12 +26,6 @@
 	to_inject = quantity_override || reagent_spec[1]
 	cooldown_time = cooldown_override || reagent_spec[2]
 
-/datum/action/cooldown/mob_cooldown/aphrodisiacal_bite/Trigger(mob/clicker, trigger_flags, atom/target)
-	if(trigger_flags & TRIGGER_SECONDARY_ACTION)
-		var/new_reagent = tgui_input_list(clicker, "Select which venom to inject.", "Venom Selection", /datum/preference/choiced/aphrodisiacal_bite_venom::aphrodisiacal_bite_choice_specs)
-		set_reagent(new_reagent)
-	. = ..()
-
 /datum/action/cooldown/mob_cooldown/aphrodisiacal_bite/set_click_ability(mob/on_who)
 	. = ..()
 	if (!.)
@@ -48,6 +42,10 @@
 
 	if (!owner.Adjacent(target_atom))
 		owner.balloon_alert(owner, "too far!")
+		return FALSE
+
+	if (target_atom == owner)
+		owner.balloon_alert(owner, "can't bite yourself!")
 		return FALSE
 
 	if(!iscarbon(target_atom))

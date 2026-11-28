@@ -36,6 +36,6 @@
 	build_path = /obj/item/clothing/head/hats/colonial
 
 /datum/design/biogen/colonial/cool_gloves
-	name = "Frontier Gloves"
+	name = "Black Gloves"
 	materials = list(/datum/material/biomass = 100)
-	build_path = /obj/item/clothing/gloves/frontier_colonist
+	build_path = /obj/item/clothing/gloves/color/black

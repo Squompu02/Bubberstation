@@ -11744,6 +11744,10 @@
 /obj/machinery/camera/autoname/directional/north,
 /turf/open/floor/iron/dark/textured_large,
 /area/station/hallway/floor1/aft)
+"cNf" = (
+/obj/item/stack/tile/pod/light,
+/turf/open/floor/plating,
+/area/station/maintenance/floor2/starboard/fore)
 "cNl" = (
 /obj/structure/cable,
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
@@ -21303,6 +21307,7 @@
 	},
 /area/station/engineering/storage/tech)
 "fkJ" = (
+/obj/item/stack/tile/pod,
 /turf/open/floor/plating,
 /area/station/maintenance/floor1/starboard/aft)
 "fkL" = (
@@ -36601,8 +36606,8 @@
 	cycle_id = "bridge"
 	},
 /obj/machinery/door/poddoor/preopen{
-	id = "bridge_blast";
-	name = "Bridge Blast Door"
+	id = "blast_miningdock";
+	name = "Mining Dock Hangar Door"
 	},
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
 /obj/structure/disposalpipe/segment{
@@ -45704,7 +45709,6 @@
 /area/station/science/circuits)
 "llt" = (
 /obj/machinery/firealarm/directional/north,
-/obj/machinery/computer/telecomms/traffic,
 /turf/open/floor/iron/smooth,
 /area/station/tcommsat/computer)
 "llv" = (
@@ -184600,7 +184604,7 @@ oyh
 wwu
 wwu
 wwu
-bDr
+cNf
 cBb
 iCg
 wpa

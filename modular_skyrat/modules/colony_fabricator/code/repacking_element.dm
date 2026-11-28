@@ -52,8 +52,7 @@
 
 	playsound(source, 'sound/items/tools/ratchet.ogg', 50, TRUE)
 
-	var/obj/item/packed_item = new item_to_pack_into(source.drop_location())
-	SEND_SIGNAL(source, COMSIG_REPACKABLE_REPACKED, packed_item)
+	new item_to_pack_into(source.drop_location())
 
 	if(istype(source, /obj))
 		var/obj/source_object = source

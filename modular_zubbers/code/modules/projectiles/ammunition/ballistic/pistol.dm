@@ -18,11 +18,10 @@
 	armor_flag = ENERGY
 	damage = 1 //ouch ouch my skin ouchie
 	damage_type = BURN
-	speed = 1.3
 	sharpness = NONE
 	embed_type = null
 	shrapnel_type = null
-	stamina = 25
+	stamina = 20
 
 /obj/item/ammo_casing/caseless/c22ls
 	caliber = LASER
@@ -42,9 +41,8 @@
 	icon = 'modular_zubbers/icons/obj/weapons/guns/projectiles.dmi'
 	icon_state = "disabler_bullet"
 	armor_flag = LASER
-	damage = 20
+	damage = 18
 	damage_type = BURN
-	speed = 1.3
 	color = "#ff0000"
 	wound_bonus = -15
 	exposed_wound_bonus = 5

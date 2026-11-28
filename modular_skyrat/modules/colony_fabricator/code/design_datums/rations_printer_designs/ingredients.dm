@@ -14,9 +14,9 @@
 	build_path = /obj/item/food/egg
 
 /datum/design/biogen/frontier_ration/ingredients/frontier_ration_chicken
-	name = "Chicken Product"
+	name = "Chicken"
 	materials = list(/datum/material/biomass = 50)
-	build_path = /obj/item/food/meat/slab/chicken/chickenproduct
+	build_path = /obj/item/food/meat/slab/chicken
 
 /datum/design/biogen/frontier_ration/ingredients/frontier_ration_mystery_meat
 	name = "Meat Product"
